@@ -96,7 +96,7 @@ td
 
 
 
-SI.NO | Roll No | Student Name | E-mail id | Contact No | You Tube link
+SI.NO | Roll No | Student Name | E-mail id | Contact No |
 -- | -- | -- | -- | -- | --
 1 | 1813 | Rakshita Dombar | 01fe23bec289@kletech.ac.in | 8431960725 |  
 2 | 1814 | Archana S Hosamani | 01fe23bec290@kletech.ac.in | 9845782728 |  
