@@ -1,6 +1,5 @@
 # TEAM INFORMATION
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -47,47 +46,16 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl64
-	{font-size:16.0pt;
-	text-align:center;
-	background:#2F75B5;
-	mso-pattern:black none;}
 .xl65
-	{font-size:16.0pt;
-	background:#2F75B5;
-	mso-pattern:black none;}
+	{font-size:14.0pt;
+	text-align:center;}
 .xl66
-	{font-size:16.0pt;
-	background:#BDD7EE;
-	mso-pattern:black none;}
+	{font-size:14.0pt;}
 .xl67
-	{font-size:16.0pt;
-	text-align:center;
-	background:#BDD7EE;
-	mso-pattern:black none;}
-.xl68
 	{color:#0563C1;
-	font-size:16.0pt;
+	font-size:14.0pt;
 	text-decoration:underline;
-	text-underline-style:single;
-	background:#BDD7EE;
-	mso-pattern:black none;}
-.xl69
-	{font-size:16.0pt;
-	background:#9BC2E6;
-	mso-pattern:black none;}
-.xl70
-	{font-size:16.0pt;
-	text-align:center;
-	background:#9BC2E6;
-	mso-pattern:black none;}
-.xl71
-	{color:#0563C1;
-	font-size:16.0pt;
-	text-decoration:underline;
-	text-underline-style:single;
-	background:#9BC2E6;
-	mso-pattern:black none;}
+	text-underline-style:single;}
 -->
 
 </head>
@@ -96,12 +64,12 @@ td
 
 
 
-SI.NO | Roll No | Student Name | E-mail id | Contact No |
--- | -- | -- | -- | -- | --
-1 | 1813 | Rakshita Dombar | 01fe23bec289@kletech.ac.in | 8431960725 |  
-2 | 1814 | Archana S Hosamani | 01fe23bec290@kletech.ac.in | 9845782728 |  
-3 | 1815 | Anisha Bena Dsouza | 01fe23bec291@kletech.ac.in | 8105435672 |  
-4 | 1816 |   |   |   |  
+SI.NO | ROLL NO | STUDENT NAME | CONTACT NO | E-mail ID
+-- | -- | -- | -- | --
+1 | 1813 | Rakshita Dombar | 8431960725 | 01fe23bec289@kletech.ac.in
+2 | 1814 | Archana S Hosamani | 9845782728 | 01fe23bec290@kletech.ac.in
+3 | 1815 | Anisha Bena Dsouza | 8105435672 | 01fe23bec291@kletech.ac.in
+4 | 1816 |   |   |  
 
 
 
