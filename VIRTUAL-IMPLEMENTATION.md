@@ -19,4 +19,6 @@
 
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/7674552b-5990-4815-9db8-51507fdb61e5)
 
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/488136fd-e462-4b2a-ae66-7f4b7515c089)
+![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a74e9712-8be4-4975-bdd1-11380da57a1d)
+![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a3dd2bfc-51b3-4fb3-a527-d33d947671e2)
+
