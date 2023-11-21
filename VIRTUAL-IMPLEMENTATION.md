@@ -7,6 +7,6 @@
 ![WhatsApp Image 2023-11-03 at 16 10 55_4bb744a5](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/d72f1f93-8d76-4451-8940-0ea4d96c91ee)
 
 
-##subsy
+##subsystem 3
+
 ![sub system 3](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/a78eaf5e-d509-44c6-86cf-830a9cc63a4d)
-stem 3
