@@ -24,3 +24,10 @@
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a74e9712-8be4-4975-bdd1-11380da57a1d)
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a3dd2bfc-51b3-4fb3-a527-d33d947671e2)
 
+## ALGORITHM
+
+## SUBSYSTEM 1
+
+![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/7defc85d-e08c-4318-b0eb-9489f6749ed6)
+
+
