@@ -13,7 +13,13 @@
 
 
 ## Complete circuit
-![Screenshot 2023-11-10 095911](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/e202b326-fde5-45ac-bd3d-fb5116d7ce21)
+![Screenshot 2023-11-10 095911](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/e202b326-fde5-45ac-bd3d-fb
+![WhatsApp Image 2023-11-23 at 22 55 41_b971126b](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/8ef320ff-ef25-424c-a013-f295c08582ce)
+5116d7ce21)
+
+
+
+
 
 ## 2D SKETCH
 
