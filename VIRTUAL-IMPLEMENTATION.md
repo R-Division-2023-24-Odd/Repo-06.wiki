@@ -39,6 +39,13 @@
 
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/256bca15-a7d4-49e1-b758-9f8ca1cff63d)
 
+## 3D MODELS
+
+## SCANNER HOLDER
+
+![WhatsApp Image 2023-11-15 at 16 37 38_fd16ea84](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/1502b83a-990b-4b25-a1bf-c59bf9b7f58d)
+
+
 
 
 
