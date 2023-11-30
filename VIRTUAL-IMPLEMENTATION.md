@@ -108,7 +108,30 @@ T=0.019257NM
 HENCE WE REQUIRE 28byj-48 Stepper Motor .
 
 ## BATTERY SIZING
-|sl.No |component| Quantity | Operating Voltage | Operatig current |
+|sl.No |component| Quantity | Operating Voltage | Operatig current of each component | Total current |
+|------|---------|----------|-------------------|------------------------------------|---------------|
+|1.|Micro servo motor-SG90|1|5v|270mA|270mA|
+|2.|28byj-48 Stepper MOTOR |1|5V|40mA|80mA|
+|3.|Arduino Mega 2560|1|5v|100mA|100mA|
+|4.|LED|3|3.5v|30mA|90mA|
+|5.|HC-05 Bluetooth module|1|3.3v|50mA|50mA|
+
+Total current consumption=590mA=0.59A
+
+Factor of safety=1.2
+
+Total current consumption(with factor of safety)=0.702A
+
+Therefore We required an adapter of 5v,1A specification
+
+
+
+
+
+
+
+
+
 
 
 
