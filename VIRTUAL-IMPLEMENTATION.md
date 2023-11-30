@@ -60,7 +60,7 @@
 
 ![WhatsApp Image 2023-11-23 at 22 55 44_3abf3ee7](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/cb7c63ef-0af8-4443-a3c1-9abb865133e8)
 
-##gear
+
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/56a254d2-b9af-4baf-87c7-5f09083e3733)
 
 
