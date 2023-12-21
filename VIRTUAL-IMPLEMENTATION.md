@@ -17,12 +17,11 @@
 
 ## 2D SKETCH
 
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/6487cd85-ece1-43ec-8776-b949bfd0e6e0)
+![WhatsApp Image 2023-12-21 at 23 21 53_9806e24f](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/0f58db7c-8894-4c93-a7a6-9133311b2d39)
 
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/7674552b-5990-4815-9db8-51507fdb61e5)
 
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a74e9712-8be4-4975-bdd1-11380da57a1d)
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a3dd2bfc-51b3-4fb3-a527-d33d947671e2)
+![WhatsApp Image 2023-12-21 at 23 21 53_c7569296](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/9f854f32-4161-485f-9f29-fa290df00255)
+
 
 ## ALGORITHM
 
