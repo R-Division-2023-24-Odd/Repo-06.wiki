@@ -40,31 +40,9 @@
 
 ## 3D MODELS
 
-## SCANNER HOLDER
-
-![WhatsApp Image 2023-11-15 at 16 37 38_fd16ea84](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/1502b83a-990b-4b25-a1bf-c59bf9b7f58d)
 
 
-![WhatsApp Image 2023-11-23 at 22 55 41_91cd5268](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/2e864382-05b3-47af-9914-503a669fcace)
 
-
-![WhatsApp Image 2023-11-23 at 22 55 42_9a72d6ed](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/89740e70-0180-4496-a3ce-c03cdf6960f5)
-
-
-![WhatsApp Image 2023-11-23 at 22 55 42_dc391e74](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/4acf89c6-643e-417a-9cd6-b6dd4e790f70)
-
-
-![WhatsApp Image 2023-11-23 at 22 55 43_872e175e](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/f628c883-8be9-4674-adb2-7532c24276af)
-
-
-![WhatsApp Image 2023-11-23 at 22 55 44_3abf3ee7](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/cb7c63ef-0af8-4443-a3c1-9abb865133e8)
-
-
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/56a254d2-b9af-4baf-87c7-5f09083e3733)
-
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/a8e20712-09d3-40e3-a193-9db3950d18cf)
-
-![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/e36c3a64-a976-4d70-b753-80fc6e09e060)
 
 ## BILL OF MATERIALS
 |sl.No |Part Name/drawing | Name of the Consumable | Specification | Qty | Fabrication process if needed |
