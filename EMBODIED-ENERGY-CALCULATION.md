@@ -18,12 +18,12 @@ FORMULAE USED
 
 7)Net embodied energy = unit embodied energy X total mass
 
-
+EMBODIED ENERGY
 
 ![WhatsApp Image 2024-01-15 at 20 41 02_21aed4f9](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/a5b18890-bce2-429e-ba51-65565c0652eb)
 
 
-
+EMBODIEDENERGY(ALTERNATIVE MATERIAL)
 
 ![WhatsApp Image 2024-01-15 at 21 18 55_20c50626](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/53f988da-80b9-4f34-a97c-81c0b6c21cb3)
 
