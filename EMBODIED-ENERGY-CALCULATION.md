@@ -50,7 +50,7 @@ by using Alternative materials like,
 6)polyethylene instead of nylon rod.
 
 
-We can save a total of  MJ of embodied energy.
+We can save a total of 211.038 MJ of embodied energy.
 
 
 
