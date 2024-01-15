@@ -24,14 +24,22 @@ FORMULAE USED
 
 
 Reductions in Embodied energy:
+
 by using Alternative materials like,
 
+
 1)Honey-comb cardboard instead of Foam sheet.
+
 2)Polycarbonate instead of acrylic sheet.
+
 3)Aluminum clamps instead of steel.
+
 4)wood pulleys instead of plastic.
+
 5)polyurethane instead of rubber belt.
+
 6)polyethylene instead of nylon rod.
+
 
 We can save a total of  MJ of embodied energy.
 
