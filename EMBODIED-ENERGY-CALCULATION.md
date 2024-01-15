@@ -25,6 +25,12 @@ FORMULAE USED
 
 
 
+![WhatsApp Image 2024-01-15 at 21 18 55_20c50626](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/53f988da-80b9-4f34-a97c-81c0b6c21cb3)
+
+
+
+
+
 
 Reductions in Embodied energy:
 
