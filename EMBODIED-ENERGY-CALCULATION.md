@@ -20,6 +20,9 @@ FORMULAE USED
 
 
 
+![WhatsApp Image 2024-01-15 at 20 41 02_21aed4f9](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/147063997/a5b18890-bce2-429e-ba51-65565c0652eb)
+
+
 
 
 
