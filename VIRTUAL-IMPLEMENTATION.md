@@ -48,6 +48,11 @@
 ![WhatsApp Image 2023-12-22 at 20 09 04_262fc827](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/86e05e99-911a-4c64-9b19-757fb6ba2381)
 ![WhatsApp Image 2023-12-22 at 20 09 30_a47d47a5](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/67985a19-7227-4a95-b5b4-703dc1a71351)
 ![WhatsApp Image 2023-12-22 at 20 09 18_7477e6de](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/dbea6894-ee54-4815-9f15-8613d1b33e99)
+![WhatsApp Image 2023-12-22 at 20 11 32_61913229](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/31a35413-4743-42a1-bd26-9baa81fc74c8)
+![WhatsApp Image 2023-12-22 at 20 17 34_4c69f7f9](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/691234e9-a6c6-4ad0-8eae-4fe59c05b150)
+![WhatsApp Image 2023-12-22 at 20 17 47_c029e793](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/8ba95802-915a-41c4-94b6-5cc75d792c42)
+# FINAL 3-D MODEL
+![WhatsApp Image 2023-12-23 at 11 44 09_b25ee458](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/fe2e7632-3803-4281-8d01-6bd99484fcb9)
 
 
 
