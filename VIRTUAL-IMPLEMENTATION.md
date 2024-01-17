@@ -39,6 +39,17 @@
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/256bca15-a7d4-49e1-b758-9f8ca1cff63d)
 
 ## 3D MODELS
+![WhatsApp Image 2023-12-22 at 20 07 29_5c499ebc](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/98de06f7-931a-4fcf-a0d5-179e42e5ece5)
+![WhatsApp Image 2023-12-22 at 20 07 42_600424c2](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/34a20d6a-f97e-40b9-8159-3fee1c545e61)
+![WhatsApp Image 2023-12-22 at 20 07 53_8b79d20f](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/caadb9e6-ff3a-4e36-88b7-1964ac4567eb)
+![WhatsApp Image 2023-12-22 at 20 08 16_37e835ce](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/8af99233-479c-44df-afcf-b6e50435d638)
+![WhatsApp Image 2023-12-22 at 20 08 02_b80586e2](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/615d6f69-7b43-4562-9747-1deea103c0ff)
+![WhatsApp Image 2023-12-22 at 20 08 47_6b31fb78](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/341bdf56-c718-4602-9f8b-8fb888d57299)
+![WhatsApp Image 2023-12-22 at 20 09 04_262fc827](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/86e05e99-911a-4c64-9b19-757fb6ba2381)
+![WhatsApp Image 2023-12-22 at 20 09 30_a47d47a5](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/67985a19-7227-4a95-b5b4-703dc1a71351)
+![WhatsApp Image 2023-12-22 at 20 09 18_7477e6de](https://github.com/R-Division-2023-24-Odd/Repo-06/assets/146342322/dbea6894-ee54-4815-9f15-8613d1b33e99)
+
+
 
 
 
