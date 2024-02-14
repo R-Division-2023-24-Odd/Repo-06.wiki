@@ -11,12 +11,6 @@
 |Score (-) |   | -16 | -8 |   | -10
 |Total |   | 2 | 14 |   | 8|
 
-
-
-FOUR DIFFERENT CONCEPT
-
-</html>
-
 # JUSTIFICATION
   | Design No. | Objective | Score Allocated | Justification for the Score |
 |-- | -- | -- | -- |--|
